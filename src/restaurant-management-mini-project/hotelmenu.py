@@ -10,8 +10,9 @@ continue_ordering = True
 
 while continue_ordering:
     item = input("Please enter the item you want to order: ")
-    if item in menu:
-        order_total += menu[item]
+    lowercase_item = item.lower()
+    if lowercase_item in menu:
+        order_total += menu[lowercase_item]
     else:
         print("Item not available on the menu!!")
 
